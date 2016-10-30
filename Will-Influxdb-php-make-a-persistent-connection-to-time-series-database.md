@@ -1,0 +1,1 @@
+The library is build on top of Guzzle and uses HTTP methods to interact with the API of influxDB. It doesn't actually create a persistent connection that you can actually close, rather it just sends an HTTP request whenever it needs to.
